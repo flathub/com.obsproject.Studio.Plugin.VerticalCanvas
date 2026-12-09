@@ -22,8 +22,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/Aitum/obs-vertical-canvas
-        tag: 1.6.8
-        commit: d7e88a551c7a842ccecacdd7c1b2fe5e2d076046
+        tag: 1.6.9
+        commit: 2dd3e86a1754807a5309c7922860e4f3da16b124
         x-checker-data:
           type: git
           is-main-source: true
